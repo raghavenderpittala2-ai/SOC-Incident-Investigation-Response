@@ -1,0 +1,19 @@
+// Microsoft Sentinel / Log Analytics example
+// Tune threshold and window for the environment.
+let lookback = 1h;
+let failureThreshold = 5;
+let correlationWindow = 30m;
+SigninLogs
+| where TimeGenerated >= ago(lookback)
+| where ResultType != "0"
+| summarize FailedCount=count(), FirstFailure=min(TimeGenerated), LastFailure=max(TimeGenerated)
+    by UserPrincipalName, IPAddress
+| where FailedCount >= failureThreshold
+| join kind=inner (
+    SigninLogs
+    | where TimeGenerated >= ago(lookback)
+    | where ResultType == "0"
+    | project UserPrincipalName, IPAddress, SuccessTime=TimeGenerated, AppDisplayName, Location
+) on UserPrincipalName, IPAddress
+| where SuccessTime between (LastFailure .. LastFailure + correlationWindow)
+| project UserPrincipalName, IPAddress, FailedCount, FirstFailure, LastFailure, SuccessTime, AppDisplayName, Location

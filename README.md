@@ -124,3 +124,15 @@ Each case study includes a scenario, investigation workflow, evidence checklist 
 | Google SecOps Detection Engineering | UDM, YARA-L concepts, correlation, MITRE mapping and tuning | [Open case study](docs/experience-projects/10-google-secops-detection-engineering.md) |
 | DNS Sinkhole and IOC Response | DNS investigation, threat intelligence, IOC validation and scoping | [Open case study](docs/experience-projects/11-dns-sinkhole-and-ioc-response.md) |
 | SIEM Detection Tuning | False-positive analysis, rule testing, precision/recall and change control | [Open case study](docs/experience-projects/12-detection-tuning-and-alert-quality.md) |
+
+
+## More SOC experience case studies
+
+| Project | Skills demonstrated | Documentation |
+|---|---|---|
+| Suspicious RDP Investigation | Windows logons, RDP, MFA/VPN correlation, lateral movement | [Open case study](docs/experience-projects/07-suspicious-rdp-investigation.md) |
+| Email Bombing Investigation | Email gateway triage, campaign analysis, mailbox and identity review | [Open case study](docs/experience-projects/08-proofpoint-email-bomb-investigation.md) |
+| EDR Response Automation | Endpoint enrichment, artefact collection, sandbox and approval gates | [Open case study](docs/experience-projects/09-trend-vision-one-response-automation.md) |
+| Google SecOps Detection Engineering | UDM, YARA-L concepts, correlation, MITRE mapping and tuning | [Open case study](docs/experience-projects/10-google-secops-detection-engineering.md) |
+| DNS Sinkhole and IOC Response | DNS investigation, threat intelligence, IOC validation and scoping | [Open case study](docs/experience-projects/11-dns-sinkhole-and-ioc-response.md) |
+| SIEM Detection Tuning | False-positive analysis, rule testing, precision/recall and change control | [Open case study](docs/experience-projects/12-detection-tuning-and-alert-quality.md) |

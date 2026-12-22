@@ -100,3 +100,19 @@ See [docs/interview-walkthrough.md](docs/interview-walkthrough.md) for a structu
 
 **Raghavender Pittala**  
 Senior SOC Analyst | Security Operations | Incident Response | Detection Engineering
+
+
+## Additional experience-based portfolio case studies
+
+These are anonymised, synthetic demonstrations of SOC work areas represented in my professional skill set. They are not copies of employer/customer incidents or proprietary playbooks.
+
+| Project | Skills demonstrated | Documentation |
+|---|---|---|
+| Phishing Email Investigation | Proofpoint-style triage, SPF/DKIM/DMARC alignment, URL and attachment analysis, mail campaign scoping | [Open case study](docs/experience-projects/01-phishing-email-investigation.md) |
+| EDR Malware Investigation | Trend Vision One / EDR workflow, process-tree analysis, IOC enrichment, endpoint response | [Open case study](docs/experience-projects/02-edr-malware-investigation.md) |
+| Vulnerability Management | Qualys / Rapid7 workflow, CVSS, EPSS, KEV, remediation verification | [Open case study](docs/experience-projects/03-vulnerability-management.md) |
+| AWS VPC Flow Logs Investigation | Cloud network telemetry, CloudTrail and GuardDuty correlation, outbound traffic triage | [Open case study](docs/experience-projects/04-aws-vpc-flow-log-investigation.md) |
+| PAM Privileged Access Investigation | Delinea-style PAM monitoring, session review, access approval and audit evidence | [Open case study](docs/experience-projects/05-pam-privileged-access-investigation.md) |
+| Windows Threat Hunting | Event-log tampering, Windows event correlation, MITRE ATT&CK T1070.001 | [Open case study](docs/experience-projects/06-threat-hunting-windows-activity.md) |
+
+Each case study includes a scenario, investigation workflow, evidence checklist or decision points, and an interview explanation. They are portfolio demonstrations and should not be described as independently deployed production projects.

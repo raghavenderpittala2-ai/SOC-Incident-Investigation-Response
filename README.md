@@ -116,3 +116,11 @@ These are anonymised, synthetic demonstrations of SOC work areas represented in 
 | Windows Threat Hunting | Event-log tampering, Windows event correlation, MITRE ATT&CK T1070.001 | [Open case study](docs/experience-projects/06-threat-hunting-windows-activity.md) |
 
 Each case study includes a scenario, investigation workflow, evidence checklist or decision points, and an interview explanation. They are portfolio demonstrations and should not be described as independently deployed production projects.
+
+
+| Suspicious RDP Investigation | Windows logons, RDP, MFA/VPN correlation, lateral movement | [Open case study](docs/experience-projects/07-suspicious-rdp-investigation.md) |
+| Email Bombing Investigation | Proofpoint-style email triage, campaign analysis, mailbox and identity review | [Open case study](docs/experience-projects/08-proofpoint-email-bomb-investigation.md) |
+| EDR Response Automation | Trend Vision One-style enrichment, artefact collection, sandbox and approval gates | [Open case study](docs/experience-projects/09-trend-vision-one-response-automation.md) |
+| Google SecOps Detection Engineering | UDM, YARA-L concepts, correlation, MITRE mapping and tuning | [Open case study](docs/experience-projects/10-google-secops-detection-engineering.md) |
+| DNS Sinkhole and IOC Response | DNS investigation, threat intelligence, IOC validation and scoping | [Open case study](docs/experience-projects/11-dns-sinkhole-and-ioc-response.md) |
+| SIEM Detection Tuning | False-positive analysis, rule testing, precision/recall and change control | [Open case study](docs/experience-projects/12-detection-tuning-and-alert-quality.md) |

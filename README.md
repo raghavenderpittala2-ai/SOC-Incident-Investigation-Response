@@ -136,3 +136,18 @@ Each case study includes a scenario, investigation workflow, evidence checklist 
 | Google SecOps Detection Engineering | UDM, YARA-L concepts, correlation, MITRE mapping and tuning | [Open case study](docs/experience-projects/10-google-secops-detection-engineering.md) |
 | DNS Sinkhole and IOC Response | DNS investigation, threat intelligence, IOC validation and scoping | [Open case study](docs/experience-projects/11-dns-sinkhole-and-ioc-response.md) |
 | SIEM Detection Tuning | False-positive analysis, rule testing, precision/recall and change control | [Open case study](docs/experience-projects/12-detection-tuning-and-alert-quality.md) |
+
+
+## Complete Cybersecurity Engineer topic coverage
+
+See the [Cybersecurity Engineer Role-Based Topic Map](docs/security-engineer-topic-map.md) for a structured guide covering SOC operations, SIEM, EDR/XDR, email security, threat intelligence, threat hunting, DFIR, vulnerability management, application security, IAM/PAM, network security, AWS cloud security, SOAR, DLP, GRC, Zero Trust and DevSecOps.
+
+### Additional case studies
+| Project | Main topics | Documentation |
+|---|---|---|
+| IAM Access Review | Identity lifecycle, MFA, least privilege and privileged access | [Open case study](docs/experience-projects/13-iam-access-review-investigation.md) |
+| Network Firewall and IDS/IPS | Firewall, proxy, network telemetry and segmentation | [Open case study](docs/experience-projects/14-network-firewall-ids-investigation.md) |
+| DLP and Data Exfiltration | Data classification, endpoint, email and cloud transfer | [Open case study](docs/experience-projects/15-dlp-data-exfiltration-investigation.md) |
+| DevSecOps and Application Security | SAST, DAST, SCA, secrets and CI/CD | [Open case study](docs/experience-projects/16-devsecops-application-security.md) |
+| Zero Trust Architecture | Identity, device trust, least privilege and segmentation | [Open case study](docs/experience-projects/17-zero-trust-security-architecture.md) |
+| Incident Reporting and RCA | Timeline, evidence, root cause and corrective actions | [Open case study](docs/experience-projects/18-security-incident-reporting-and-rca.md) |

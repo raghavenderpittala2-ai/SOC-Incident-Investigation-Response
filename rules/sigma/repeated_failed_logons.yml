@@ -1,0 +1,22 @@
+title: Repeated Failed Logons
+id: 6b34ed89-47f5-4d43-88d2-bfc3db4a5c11
+status: experimental
+description: Detects repeated failed logons; correlate with a subsequent success in the SIEM.
+logsource:
+  category: authentication
+  product: windows
+detection:
+  selection:
+    EventID: 4625
+  condition: selection
+fields:
+  - TargetUserName
+  - IpAddress
+  - WorkstationName
+falsepositives:
+  - Password mistakes by legitimate users
+  - Misconfigured services
+level: medium
+tags:
+  - attack.credential_access
+  - attack.t1110
